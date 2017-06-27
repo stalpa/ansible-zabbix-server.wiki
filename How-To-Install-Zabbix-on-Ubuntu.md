@@ -20,7 +20,9 @@ Once you install this package the Percona repositories should be added. You can 
 Shell commands for Ubuntu 16.04 LTS (xenial):
 
 > wget http://repo.zabbix.com/zabbix/3.2/ubuntu/pool/main/z/zabbix-release/zabbix-release_3.2-1+xenial_all.deb
+
 > dpkg -i zabbix-release_3.2-1+xenial_all.deb
+
 > apt-get update
 
 Installing packages
@@ -58,7 +60,9 @@ Starting Zabbix server process
 Now you may start Zabbix server process and make it start at system boot
 
 > service zabbix-server start
+
 > update-rc.d zabbix-server enable
+
 PHP configuration for Zabbix frontend
 
 Apache configuration file for Zabbix frontend is located in /etc/zabbix/apache.conf. Some PHP settings are already configured. But it's necessary to uncomment the “date.timezone” setting and set the right timezone for you.
