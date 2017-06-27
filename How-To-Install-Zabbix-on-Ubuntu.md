@@ -50,10 +50,11 @@ Database configuration for Zabbix server
 Edit server host, name, user and password in zabbix_server.conf as follows, where DBPassword is the password you've set creating initial database::
 
 > vi /etc/zabbix/zabbix_server.conf
-DBHost=localhost
-DBName=zabbix
-DBUser=zabbix
-DBPassword=<password>
+
+`DBHost=localhost`
+`DBName=zabbix`
+`DBUser=zabbix`
+`DBPassword=<password>`
 
 Starting Zabbix server process
 
