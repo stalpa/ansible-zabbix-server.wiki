@@ -1,4 +1,4 @@
-#https://www.percona.com/doc/percona-server/LATEST/installation/apt_repo.html
+#man https://www.percona.com/doc/percona-server/LATEST/installation/apt_repo.html
 
 Installing Percona Server from Percona apt repository
 1. Fetch the repository packages from Percona web:
@@ -15,7 +15,7 @@ Once you install this package the Percona repositories should be added. You can 
 4. After that you can install the server package:
 > sudo apt-get install percona-server-server-5.7
 
-#https://www.zabbix.com/documentation/3.2/manual/installation/install_from_packages/repository_installation
+#man https://www.zabbix.com/documentation/3.2/manual/installation/install_from_packages/repository_installation
 
 Shell commands for Ubuntu 16.04 LTS (xenial):
 
@@ -69,10 +69,9 @@ php_value post_max_size 16M
 php_value upload_max_filesize 2M
 php_value max_input_time 300
 php_value always_populate_raw_post_data -1
-# php_value date.timezone Europe/Riga
+php_value date.timezone Europe/Riga
 After that you need to restart Apache web server:
 
 > service apache2 restart
 
-Installing frontend
-
+Installing frontend...
