@@ -67,13 +67,14 @@ PHP configuration for Zabbix frontend
 
 Apache configuration file for Zabbix frontend is located in /etc/zabbix/apache.conf. Some PHP settings are already configured. But it's necessary to uncomment the “date.timezone” setting and set the right timezone for you.
 
-php_value max_execution_time 300
-php_value memory_limit 128M
-php_value post_max_size 16M
-php_value upload_max_filesize 2M
-php_value max_input_time 300
-php_value always_populate_raw_post_data -1
-php_value date.timezone Europe/Riga
+`php_value max_execution_time 300`
+`php_value memory_limit 128M`
+`php_value post_max_size 16M`
+`php_value upload_max_filesize 2M`
+`php_value max_input_time 300`
+`php_value always_populate_raw_post_data -1`
+`php_value date.timezone Europe/Riga`
+
 After that you need to restart Apache web server:
 
 > service apache2 restart
