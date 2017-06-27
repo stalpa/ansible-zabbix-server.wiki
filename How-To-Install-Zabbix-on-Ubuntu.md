@@ -45,6 +45,7 @@ Create Zabbix database and user on MySQL by the following commands, where <root_
 Then import initial schema and data. You will be prompted to enter your newly created password.
 
 > zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -uzabbix -p zabbix
+
 Database configuration for Zabbix server
 
 Edit server host, name, user and password in zabbix_server.conf as follows, where DBPassword is the password you've set creating initial database::
