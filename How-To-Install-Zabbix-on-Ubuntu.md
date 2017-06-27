@@ -11,3 +11,9 @@ Once you install this package the Percona repositories should be added. You can 
 
 3. Remember to update the local cache:
 > sudo apt-get update
+
+4. After that you can install the server package:
+> sudo apt-get install percona-server-server-5.7
+
+#https://www.zabbix.com/documentation/3.2/manual/installation/install_from_packages/repository_installation
+
